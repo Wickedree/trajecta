@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trajecta</title>
+	<link rel="stylesheet" href="stylesheet.css">
+  </head>
+  
+  <body>
+     <!--HERO-->
+      <div class="main-image">
+	     <div class="container">
+		     <h1><span>Trajecta</span></h1>
+			 <span class="cen">The Road to Better Outcomes</span>
+			 <a class="button" href="">Start Now</a>
+		 </div>
+	  </div>
+	  
+	 <!--MAIN-->
+	 <main>
+		 <div class="about-us">
+		     <p class="about-us-first-paragraph">Every organization is on a trajectory. The question is whether it's leading where you want to go. Trajecta helps businesses and leaders gain clarity, make confident
+	         decisions, and move purposefully toward better outcomes.</p>
+		 
+		     <p class="about-us-second-paragraph">At Trajecta, we believe that meaningful progress starts with clarity of direction. Every organization faces decisions that shape its future, from navigating challenges
+		     and managing change to pursuing growth and new opportunities. While the path forward is rarely straightforward, the right strategy and insight can transform uncertainty
+		     into confidence. Our role is to help clients understand where they are today, identify where they want to go, and create a practical roadmap for getting there.</p>
+			 
+			 <button class="about-us-readmore-button">Read More</button>
+		 
+		     <!--<p>We combine analytical thinking with a results-focused approach to help organizations make informed decisions and achieve measurable outcomes. Whether supporting
+		     strategic planning, performance improvement, operational effectiveness, or long-term growth initiatives, we focus on solutions that are both practical and sustainable.
+		     We believe success is built through collaboration, clear communication, and a commitment to continuous improvement.</p>
+		 
+		     <p>More than advisors, we strive to be trusted partners in our clients' journeys. By providing clarity, guidance, and actionable insight, we help businesses and leaders
+		     build momentum, overcome obstacles, and move confidently toward a better future. Because every organization is on a trajectory—and the right direction makes all the
+		     difference.</p>-->
+		 </div>
+		 
+		 <div class="method-section">
+			 <div class="method-flexbox-container">
+			     <div class="method-flexbox-item">
+				     <img src="icons/predict-blue-icon.svg" alt="predict" class="icon">
+					 <p>Predict</p>
+				 </div>
+				 
+				 <div class="method-flexbox-item">
+				     <img src="icons/plan-blue-icon.svg" alt="plan" class="icon">
+					 <p>Plan</p>
+				 </div>
+				 
+				 <div class="method-flexbox-item">
+				     <img src="icons/progress-blue-icon.svg" alt="progress" class="icon">
+					 <p>Progress</p>
+				 </div>
+			 </div>
+		 </div>
+		 
+		 <div class="our-values-section">
+		     <h2>Our values</h2>
+			 <div class="values-flexbox-container">
+			     <div class="values-flexbox-item">
+			         <p class="values-flexbox-item-title">Clarity</p>
+					 <p>We believe better decisions begin with a clear understanding of the situation at hand. By cutting through complexity and focusing on what matters most, we help clients gain the insight needed to move forward with confidence.</p>
+				 </div>
+				 
+				 <div class="values-flexbox-item">
+				     <p class="values-flexbox-item-title">Partnership</p>
+					 <p>The best outcomes are achieved together. We work alongside our clients, building trusted relationships based on collaboration, transparency, and a shared commitment to success.</p>
+				 </div>
+				 
+				 <div class="values-flexbox-item">
+				     <p class="values-flexbox-item-title">Practicality</p>
+					 <p>Ideas only create value when they can be put into action. Our approach is grounded in realistic solutions that address real-world challenges and deliver meaningful, measurable improvements.</p>
+				 </div>
+				 
+				 <div class="values-flexbox-item">
+				     <p class="values-flexbox-item-title">Results</p>
+					 <p>Every recommendation, strategy, and action should contribute to a positive outcome. We stay focused on creating lasting value and helping our clients achieve the goals that matter most to them.</p>
+				 </div>
+			 </div>
+		 </div>
+		 
+		 <div class="meet-founder-grid-container">
+		     <div class="ceo-quote" style="grid-area:quote">
+		         <blockquote>"Success is rarely about working harder in the same direction. It starts with choosing the right direction. Trajecta helps organizations find and follow the path to better outcomes."</blockquote>
+			     <p>Daniel Foster</p>
+			 </div>
+			 
+			 <img src="media/founder.jpg" alt="Daniel Foster, Trajecta's Founder and CEO" class="founder-photo" style="grid-area:photo">
+			 
+			 <div style="grid-area:cat-button" class="cat-founder-section">
+			     <p>Ready to improve your trajectory?</p>
+			     <button>Schedule a Meeting</button>
+			 </div>
+		 </div>
+	 </main>
+	 
+	 <footer>
+	     <div class="footer-content-flexbox">
+		     <div class="footer-content-flexbox-item">
+			     <p class="footer-logo">Trajecta</p>
+				 <p class="footer-tagline">The Road to Better Outcomes</p>
+			 </div>
+			 
+			 <div class="footer-content-flexbox-item">
+			     <nav>
+			     <ul class="navbar">
+				     <li><a href="" class="footer-link">Get Started</a></li>
+					 <li><a href="" class="footer-link">About</a></li>
+					 <li><a href="" class="footer-link">Services</a></li>
+					 <li><a href="" class="footer-link">Career</a></li>
+				 </ul>
+				 </nav>
+			 </div>
+			 
+			 <div class="footer-content-flexbox-item">
+			     <p class="contact-info-title">contact information</p>
+				 <p><a href="" class="footer-link">hello@trajecta.com</a></p>
+				 <p><a href="" class="footer-link">LinkedIn</a></p>
+			 </div>
+		 </div>
+	     <p class="copyright-footer">© 2026 Trajecta. All rights reserved. <a href="">Term & Conditions</a></p>
+	 </footer>
+  </body>
+  
+</html>
